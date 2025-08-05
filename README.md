@@ -1,11 +1,5 @@
 # Socket Chat Application
 
-**Author:** Jiya Raval  
-**Enrolment Number:** 230272  
-**Batch:** CSE-C4  
-**Semester:** 4  
-**Subject:** Data Communication and Networking (DCN)
-
 ## Overview
 This project is a lightweight socket-based chat application designed to demonstrate key networking concepts. It includes a multi-threaded server and a simple client with a clean user interface.
 
